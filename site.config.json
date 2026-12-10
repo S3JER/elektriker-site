@@ -1,0 +1,229 @@
+{
+  "company": {
+    "name": "Firmanavn El",
+    "legalName": "Firmanavn El ApS",
+    "trade": "Autoriseret elinstallatør",
+    "phone": "+45 00 00 00 00",
+    "email": "kontakt@eksempel.dk",
+    "street": "Vejnavn 1",
+    "city": "0000 Bynavn",
+    "area": "Bynavn og omegn",
+    "areas": [],
+    "cvr": "00000000",
+    "authorisation": "",
+    "hours": [
+      ["Mandag–torsdag", "7.00–15.30"],
+      ["Fredag", "7.00–13.00"],
+      ["Weekend", "Lukket"]
+    ],
+    "facebook": "",
+    "instagram": "",
+    "mapsUrl": ""
+  },
+
+  "site": {
+    "url": "",
+    "lang": "da",
+    "heroImage": "",
+    "description": "Elektriker til bolig og erhverv. Belysning, eltavler, ladestandere, solceller og fejlfinding."
+  },
+
+  "hero": {
+    "title": "Elektriker til bolig og erhverv i {area}",
+    "text": "Vi laver alt fra en ekstra stikkontakt til nye eltavler, ladestandere og solceller. Ring eller skriv og få et uforpligtende tilbud."
+  },
+
+  "intro": {
+    "title": "El-arbejde der bliver lavet ordentligt første gang",
+    "paragraphs": [
+      "{name} hjælper både private og virksomheder med el-installationer. Vi tager de små opgaver lige så alvorligt som de store, og du får altid besked om pris og tidsplan, før vi går i gang.",
+      "Alt arbejde bliver udført efter gældende regler, og du får dokumentation på det, vi har lavet. Er du i tvivl om, hvad der skal til, så ring. Det koster ikke noget at spørge."
+    ]
+  },
+
+  "services": [
+    {
+      "slug": "belysning",
+      "title": "Belysning",
+      "icon": "bulb",
+      "image": "",
+      "teaser": "Lys der passer til rummet, inde og ude.",
+      "lead": "God belysning handler om mere end at hænge en lampe op. Vi hjælper med at planlægge lyset, så det virker i hverdagen.",
+      "body": [
+        "Vi monterer spots, skinner, pendler og udendørs belysning, og vi sørger for, at lysdæmpere og lyskilder passer sammen, så du undgår flimmer og summen.",
+        "Skal du have nyt køkken, bad eller terrasse, er det en god idé at tage os med tidligt. Så kan kabler og dåser komme på plads, inden der bliver lukket til."
+      ],
+      "bullets": [
+        "Indbygningsspots og LED-bånd",
+        "Udendørs- og havebelysning",
+        "Lysdæmpere og bevægelsessensorer",
+        "Udskiftning til LED i hele boligen",
+        "Belysning i butik, kontor og lager"
+      ]
+    },
+    {
+      "slug": "smart-home",
+      "title": "Smart home",
+      "icon": "home",
+      "image": "",
+      "teaser": "Styr lys, varme og stikkontakter fra telefonen.",
+      "lead": "Et smart home skal være nemt at bruge for alle i huset. Vi sætter det op, så det også virker den dag, internettet er nede.",
+      "body": [
+        "Vi installerer og programmerer intelligente løsninger til lys, varme, solafskærmning og strømstyring. Du kan starte med et enkelt rum og bygge på senere.",
+        "Vi gennemgår dine ønsker sammen med dig og anbefaler et system, der passer til boligen og budgettet."
+      ],
+      "bullets": [
+        "Lysstyring og scenarier",
+        "Varmestyring rum for rum",
+        "Trådløse og kablede løsninger",
+        "Styring af ladestander og forbrug",
+        "Opsætning og gennemgang af app"
+      ]
+    },
+    {
+      "slug": "solceller",
+      "title": "Solceller",
+      "icon": "sun",
+      "image": "",
+      "teaser": "Producér din egen strøm, med eller uden batteri.",
+      "lead": "Et solcelleanlæg skal dimensioneres efter dit forbrug og dit tag. Vi regner på det, før du beslutter dig.",
+      "body": [
+        "Vi står for el-installationen fra inverter til eltavle og sørger for tilmelding af anlægget. Du får en samlet pris, så du ved, hvad der er med.",
+        "Har du allerede solceller, kan vi hjælpe med fejlfinding, udskiftning af inverter eller eftermontering af batteri."
+      ],
+      "bullets": [
+        "Beregning af anlæggets størrelse",
+        "Montering og tilslutning",
+        "Batteriløsninger",
+        "Tilmelding af anlægget",
+        "Service på eksisterende anlæg"
+      ]
+    },
+    {
+      "slug": "varmepumper",
+      "title": "Varmepumper",
+      "icon": "fan",
+      "image": "",
+      "teaser": "El-tilslutning og rådgivning om den rigtige løsning.",
+      "lead": "En varmepumpe trækker en del strøm, og installationen skal kunne følge med. Vi tjekker tavle og forsyning og laver tilslutningen.",
+      "body": [
+        "Vi hjælper med at vurdere, om din eltavle og stikledning kan klare en varmepumpe, og vi laver den nødvendige el-installation.",
+        "Skal varmepumpen styres sammen med solceller eller et smart home-system, sætter vi også det op."
+      ],
+      "bullets": [
+        "Gennemgang af tavle og forsyning",
+        "El-tilslutning af varmepumpe",
+        "Egen gruppe og korrekt sikring",
+        "Styring sammen med solceller",
+        "Rådgivning før du køber"
+      ]
+    },
+    {
+      "slug": "nybyg-og-renovering",
+      "title": "Nybyg og renovering",
+      "icon": "build",
+      "image": "",
+      "teaser": "Komplet el-installation fra tegning til færdigmelding.",
+      "lead": "Bygger du nyt eller renoverer, laver vi hele el-installationen og koordinerer med de andre håndværkere.",
+      "body": [
+        "Vi gennemgår tegningerne med dig og placerer stik, afbrydere og lampeudtag, så de passer til, hvordan du bruger rummene.",
+        "Ved renovering af ældre boliger ser vi også på den eksisterende installation, så du ikke bygger nyt oven på noget, der burde skiftes."
+      ],
+      "bullets": [
+        "El-projektering ud fra tegninger",
+        "Komplet installation i nybyg",
+        "Tilbygning, køkken og bad",
+        "Udskiftning af gamle installationer",
+        "Dokumentation og færdigmelding"
+      ]
+    },
+    {
+      "slug": "ladestander",
+      "title": "Ladestander",
+      "icon": "plug",
+      "image": "",
+      "teaser": "Lad elbilen hjemme eller på arbejdspladsen.",
+      "lead": "Vi monterer ladestandere til private, boligforeninger og virksomheder og sørger for, at installationen kan holde til det.",
+      "body": [
+        "Inden vi monterer, tjekker vi din eltavle og stikledning. Nogle gange kræver en ladestander en større forsyning, og det er rart at vide på forhånd.",
+        "Vi kan sætte ladestanderen op med laststyring, så den skruer ned, når resten af huset bruger meget strøm."
+      ],
+      "bullets": [
+        "Montering af alle gængse ladestandere",
+        "Tjek af tavle og forsyning",
+        "Laststyring",
+        "Løsninger til flere ladepunkter",
+        "Tilslutning til solceller"
+      ]
+    },
+    {
+      "slug": "eltavle",
+      "title": "Ny eltavle",
+      "icon": "panel",
+      "image": "",
+      "teaser": "Udskiftning af gamle tavler og sikringer.",
+      "lead": "En ældre eltavle med skruesikringer er sjældent bygget til nutidens forbrug. En ny tavle giver bedre sikkerhed og plads til udvidelser.",
+      "body": [
+        "Vi skifter tavlen, mærker grupperne op og tester installationen bagefter. De fleste tavleudskiftninger i en bolig kan klares på en dag.",
+        "Skal du have ladestander, varmepumpe eller solceller senere, forbereder vi tavlen til det med det samme."
+      ],
+      "bullets": [
+        "Udskiftning af tavle og sikringer",
+        "HPFI-afbryder og gruppeafbrydere",
+        "Tydelig opmærkning af grupper",
+        "Plads til senere udvidelser",
+        "Test og dokumentation"
+      ]
+    },
+    {
+      "slug": "eltjek",
+      "title": "Eltjek",
+      "icon": "check",
+      "image": "",
+      "teaser": "Få installationen gennemgået, før der opstår fejl.",
+      "lead": "Et eltjek er en gennemgang af boligens el-installation. Du får en skriftlig oversigt over, hvad der er i orden, og hvad der bør udbedres.",
+      "body": [
+        "Vi ser på tavle, HPFI, synlige installationer og de steder, hvor der typisk opstår problemer i ældre boliger.",
+        "Det er især relevant, hvis du har købt et ældre hus, skal til at renovere eller oplever sikringer, der slår fra."
+      ],
+      "bullets": [
+        "Gennemgang af eltavle og HPFI",
+        "Kontrol af stikkontakter og afbrydere",
+        "Måling og test",
+        "Skriftlig oversigt med anbefalinger",
+        "Tilbud på udbedring, hvis du ønsker det"
+      ]
+    }
+  ],
+
+  "needs": [
+    { "title": "Du bygger nyt eller renoverer", "text": "Vi laver hele installationen og følger byggeriet.", "href": "nybyg-og-renovering.html" },
+    { "title": "Du vil have en lavere elregning", "text": "Solceller, LED og styring af forbruget.", "href": "solceller.html" },
+    { "title": "Du driver en virksomhed", "text": "Installation, service og faste aftaler.", "href": "erhverv.html" },
+    { "title": "Noget er holdt op med at virke", "text": "Vi finder fejlen og får strømmen tilbage.", "href": "service.html" }
+  ],
+
+  "process": [
+    { "title": "Du kontakter os", "text": "Ring eller skriv og fortæl kort, hvad opgaven går ud på." },
+    { "title": "Vi ser på opgaven", "text": "Ved større opgaver kommer vi forbi. Du får et skriftligt tilbud." },
+    { "title": "Arbejdet bliver udført", "text": "Vi aftaler en dag og rydder op efter os, når vi er færdige." },
+    { "title": "Gennemgang", "text": "Vi tester installationen og gennemgår den med dig." }
+  ],
+
+  "reviews": [
+    { "placeholder": true, "text": "Pladsholder. Indsæt en rigtig kundeudtalelse her.", "name": "Kundens navn", "source": "" },
+    { "placeholder": true, "text": "Pladsholder. Indsæt en rigtig kundeudtalelse her.", "name": "Kundens navn", "source": "" },
+    { "placeholder": true, "text": "Pladsholder. Indsæt en rigtig kundeudtalelse her.", "name": "Kundens navn", "source": "" }
+  ],
+
+  "faq": [
+    { "q": "Hvad koster det at få en elektriker ud?", "a": "Det afhænger af opgaven. Mindre opgaver afregnes typisk efter medgået tid og materialer, og større opgaver får du et fast tilbud på. Du kender altid prisen eller timeprisen, før vi går i gang." },
+    { "q": "Kommer I ud og ser på opgaven først?", "a": "Ved større opgaver kommer vi gerne forbi, så tilbuddet passer til forholdene. Mindre opgaver kan vi ofte give en pris på ud fra et par billeder." },
+    { "q": "Hvilket område dækker I?", "a": "Vi kører primært i {area}. Ligger du lidt længere væk, så ring alligevel, så finder vi ud af det." },
+    { "q": "Må jeg selv lave noget af el-arbejdet?", "a": "Du må selv lave enkelte ting, for eksempel skifte afbrydere og stikkontakter og sætte lamper op, hvis du følger reglerne. Faste installationer, eltavler og nye grupper skal laves af en autoriseret elinstallatør." },
+    { "q": "Hvor hurtigt kan I komme?", "a": "Akutte fejl prøver vi at tage samme dag eller dagen efter. Planlagte opgaver aftaler vi en dato for, når du har sagt ja til tilbuddet." },
+    { "q": "Får jeg dokumentation på arbejdet?", "a": "Ja. Du får dokumentation på det udførte arbejde, og vi gennemgår installationen med dig, når vi er færdige." }
+  ],
+
+  "gallery": []
+}
