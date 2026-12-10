@@ -1,20 +1,18 @@
 {
   "company": {
-    "name": "Firmanavn El",
-    "legalName": "Firmanavn El ApS",
+    "name": "ACM El & og Teknik ApS",
+    "legalName": "ACM El & og Teknik ApS",
     "trade": "Autoriseret elinstallatør",
     "phone": "+45 00 00 00 00",
     "email": "kontakt@eksempel.dk",
-    "street": "Vejnavn 1",
-    "city": "0000 Bynavn",
-    "area": "Bynavn og omegn",
-    "areas": [],
+    "street": "Gran allé 5",
+    "city": "8600 Silkeborg",
+    "area": "Silkeborg og omegn",
+    "areas": ["Silkeborg"],
     "cvr": "00000000",
     "authorisation": "",
     "hours": [
-      ["Mandag–torsdag", "7.00–15.30"],
-      ["Fredag", "7.00–13.00"],
-      ["Weekend", "Lukket"]
+      ["Mandag–søndag", "Døgnåbent"]
     ],
     "facebook": "",
     "instagram": "",
@@ -24,6 +22,7 @@
   "site": {
     "url": "",
     "lang": "da",
+    "logo": "assets/img/logo.jpg",
     "heroImage": "",
     "description": "Elektriker til bolig og erhverv. Belysning, eltavler, ladestandere, solceller og fejlfinding."
   },

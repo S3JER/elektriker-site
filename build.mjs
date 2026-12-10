@@ -30,9 +30,11 @@ const icons = {
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${(icons[name] || icons.check)}</svg>`;
 
-// Logo mark: a Danish wall socket. Replace with the real logo in header() if there is one.
-const mark = '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#10294d"/><circle cx="11.5" cy="13" r="2.6" fill="#f5c400"/><circle cx="22.5" cy="13" r="2.6" fill="#f5c400"/><path d="M12.5 21h9a4.5 4.5 0 0 1-9 0z" fill="#f5c400"/></svg>';
-const favicon = "data:image/svg+xml," + encodeURIComponent(mark.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" '));
+// Optional uploaded logo in site.logo; fall back to the Danish wall-socket mark.
+const mark = cfg.site.logo
+  ? `<img src="${esc(cfg.site.logo)}" alt="${esc(c.name)}" />`
+  : '<svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#10294d"/><circle cx="11.5" cy="13" r="2.6" fill="#f5c400"/><circle cx="22.5" cy="13" r="2.6" fill="#f5c400"/><path d="M12.5 21h9a4.5 4.5 0 0 1-9 0z" fill="#f5c400"/></svg>';
+const favicon = cfg.site.logo ? esc(cfg.site.logo) : "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="7" fill="#10294d"/><circle cx="11.5" cy="13" r="2.6" fill="#f5c400"/><circle cx="22.5" cy="13" r="2.6" fill="#f5c400"/></svg>');
 
 const nav = [
   ["index.html", "Forside"],
@@ -64,7 +66,7 @@ function header(current) {
 </div>
 <header class="header">
   <div class="wrap">
-    <a class="logo" href="index.html">${mark}<span>${esc(c.name)}</span></a>
+    <a class="logo" href="index.html">${mark}</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Hovedmenu">
       <ul class="nav-list">

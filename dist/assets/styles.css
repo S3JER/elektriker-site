@@ -84,8 +84,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 800; font-stretch: 122%; font-size: 1.25rem; letter-spacing: -0.01em; }
+.logo { display: inline-flex; align-items: center; color: var(--navy); text-decoration: none; }
 .logo svg { width: 34px; height: 34px; flex: none; }
+.logo img { display: block; width: min(220px, 46vw); height: 56px; object-fit: contain; object-position: left center; }
+@media (max-width: 860px) { .logo img { width: min(180px, 48vw); height: 50px; } }
 
 .nav-toggle { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 8px 14px; background: none; border: 2px solid var(--navy); border-radius: 6px; color: var(--navy); font: inherit; font-weight: 700; cursor: pointer; }
 .nav ul.nav-list { display: flex; align-items: center; gap: 4px; }
