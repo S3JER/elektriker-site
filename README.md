@@ -7,12 +7,15 @@ no third-party requests (the font is self-hosted), so no cookie banner is needed
 
 `dist/` is the finished site. Upload its contents to any web server.
 
-To change content, edit `site.config.json` and rebuild:
+To change company details, edit `site.config.json`. Site copy and its
+translations are in `src/locales/da.json` and `src/locales/en.json`. Keep the
+same Danish text keys in both files and rebuild:
 
     node build.mjs
 
-Needs Node 18+ and nothing else. `{name}` and `{area}` in any config text are
-replaced with the company name and area.
+Needs Node 18+ and nothing else. The build writes Danish pages to `dist/` and
+English pages to `dist/en/`. `{name}` and `{area}` in locale text are replaced
+with the company name, trade and service area.
 
 ## Replace before going live
 

@@ -81,6 +81,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .topbar a { color: inherit; text-decoration: none; }
 .topbar a:hover { text-decoration: underline; }
 .topbar-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.language-switch { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; text-underline-offset: 3px; }
+.language-flag { width: 20px; height: 14px; flex: none; border: 1px solid rgba(255, 255, 255, .35); border-radius: 2px; }
 
 .header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
