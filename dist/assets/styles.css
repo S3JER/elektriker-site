@@ -18,13 +18,14 @@
   --blue: #1b63c4;
   --yellow: #f5c400;      /* change this to rebrand the accent */
   --green: #2e9e4a;
+  --black:#000000;
   --paper: #f2f4f7;
   --card: #ffffff;
   --line: #d8dee7;
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --wrap: 1160px;
   --gutter: clamp(16px, 4vw, 40px);
-  --earth: repeating-linear-gradient(135deg, var(--yellow) 0 14px, var(--green) 14px 28px);
+  --earth: repeating-linear-gradient(135deg, var(--yellow) 0 14px, var(--black) 14px 28px);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -227,6 +228,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Contact band */
 .contact-band .split { align-items: center; }
+.map-embed { display: block; width: 100%; height: clamp(280px, 42vw, 450px); margin-top: 1rem; border: 0; border-radius: 8px; }
 .contact-lines { display: grid; gap: 10px; margin-top: 1.5rem; }
 .contact-lines a { color: #fff; font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 800; font-stretch: 115%; text-decoration-color: var(--yellow); text-underline-offset: 6px; overflow-wrap: anywhere; }
 .hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }

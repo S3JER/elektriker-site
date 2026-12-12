@@ -92,6 +92,9 @@ function header(current) {
 }
 
 const hoursRows = () => c.hours.map(([d, h]) => `<tr><th scope="row">${t(d)}</th><td>${t(h)}</td></tr>`).join("");
+const mapEmbed = () => c.mapsEmbedUrl
+  ? `<iframe class="map-embed" src="${esc(c.mapsEmbedUrl)}" title="${t("Kort")}" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+  : "";
 
 function plate(extraClass = "") {
   const rows = [
@@ -121,6 +124,7 @@ function contactBand() {
     <div>
       <table class="hours"><caption class="muted" style="text-align:left;color:#dbe4f2;padding-bottom:6px">${t("Åbningstider")}</caption><tbody>${hoursRows()}</tbody></table>
       <p style="margin-top:1rem;color:#dbe4f2">${t(c.street)}, ${t(c.city)}. <a href="${esc(maps)}" rel="noopener" style="color:#fff">${t("Find vej")}</a></p>
+      ${mapEmbed()}
     </div>
   </div>
 </section>`;
@@ -361,6 +365,7 @@ pages.push({
       <ul class="ticks"><li>Hvad opgaven går ud på</li><li>Adressen, hvor arbejdet skal udføres</li><li>Et par billeder af eltavlen eller stedet</li><li>Hvornår du helst vil have det lavet</li></ul>
       <h2>Adresse</h2>
       <p>${esc(c.legalName)}<br>${t(c.street)}<br>${t(c.city)}<br><a href="${esc(maps)}" rel="noopener">${t("Find vej på kort")}</a></p>
+      ${mapEmbed()}
       <h2>Åbningstider</h2>
       <table class="hours on-light" style="max-width:420px"><tbody>${hoursRows()}</tbody></table>
     </div>

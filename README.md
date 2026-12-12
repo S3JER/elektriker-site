@@ -23,7 +23,8 @@ Everything below is placeholder data in `site.config.json`:
 
 - `company`: name, legal name, phone, email, address, CVR, opening hours, area.
   `authorisation` (shown on the contact plate) and `areas` (footer list),
-  `facebook`, `instagram` and `mapsUrl` are optional and hidden when empty.
+  `facebook`, `instagram`, `mapsUrl` and `mapsEmbedUrl` are optional. The map
+  embed is shown beside the directions link when `mapsEmbedUrl` is set.
 - `company.trade` says "Autoriseret elinstallatør". Only keep it if it is true.
 - `reviews`: three marked placeholders. Put in real customer quotes or set
   `"reviews": []` to drop the section.
